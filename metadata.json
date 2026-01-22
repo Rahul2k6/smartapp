@@ -1,0 +1,8 @@
+{
+  "name": "Copy of AISAM - Smart Academic Management",
+  "description": "An AI-powered academic ERP and mentee risk assessment system for faculty and mentors, featuring automated risk calculation and AI-generated counselling scripts.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
